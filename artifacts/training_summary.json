@@ -1,0 +1,52 @@
+{
+    "all_models": {
+        "LogisticRegression": {
+            "best_params": {
+                "model__C": 10.0,
+                "model__class_weight": null,
+                "model__solver": "liblinear",
+                "smote__k_neighbors": 3
+            },
+            "best_cv_f1": 0.6305642790429339,
+            "train_f1": 0.6303664921465969,
+            "test_f1": 0.6184074457083765,
+            "gap_train_test": 0.011959046438220433,
+            "gap_cv_test": 0.012156833334557415,
+            "fit_status": "underfit"
+        },
+        "RandomForest": {
+            "best_params": {
+                "model__class_weight": null,
+                "model__max_depth": 8,
+                "model__min_samples_split": 5,
+                "model__n_estimators": 120,
+                "smote__k_neighbors": 3
+            },
+            "best_cv_f1": 0.6393976335593446,
+            "train_f1": 0.6874304783092324,
+            "test_f1": 0.6215316315205327,
+            "gap_train_test": 0.06589884678869973,
+            "gap_cv_test": 0.017866002038811946,
+            "fit_status": "good_fit"
+        },
+        "XGBoost": {
+            "best_params": {
+                "model__colsample_bytree": 1.0,
+                "model__learning_rate": 0.1,
+                "model__max_depth": 3,
+                "model__n_estimators": 80,
+                "model__scale_pos_weight": 1.0,
+                "model__subsample": 0.8,
+                "smote__k_neighbors": 3
+            },
+            "best_cv_f1": 0.6399774292935229,
+            "train_f1": 0.6577493457400407,
+            "test_f1": 0.6374133949191686,
+            "gap_train_test": 0.02033595082087214,
+            "gap_cv_test": 0.0025640343743542626,
+            "fit_status": "good_fit"
+        }
+    },
+    "selected_best_model": "XGBoost",
+    "selection_basis": "best_cv_f1"
+}

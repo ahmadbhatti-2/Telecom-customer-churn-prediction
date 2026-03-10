@@ -1,0 +1,4 @@
+tenure,MonthlyCharges,TotalCharges,avg_monthly_spend,service_count,Contract,InternetService,PaymentMethod,SeniorCitizen,Partner,Dependents,MultipleLines,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,PaperlessBilling,is_month_to_month,is_electronic_check,tenure_group,churn_probability,predicted_churn,predicted_churn_label
+12,70.35,844.2,70.35000000000001,3,Month-to-month,Fiber optic,Electronic check,No,No,No,No,No,Yes,No,No,Yes,Yes,Yes,0-12,0.7522158,1,Yes
+36,95.1,3423.6,95.1,8,One year,Fiber optic,Bank transfer (automatic),Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,No,25-48,0.24955887,0,No
+60,45.25,2715.0,45.25,3,Two year,DSL,Credit card (automatic),No,Yes,Yes,No,Yes,No,No,Yes,No,No,No,49+,0.022156317,0,No

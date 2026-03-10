@@ -1,0 +1,4 @@
+gender,tenure,MonthlyCharges,TotalCharges,Contract,InternetService,PaymentMethod,SeniorCitizen,Partner,Dependents,PhoneService,MultipleLines,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,PaperlessBilling,StreamingTV,StreamingMovies
+Male,12,70.35,844.20,Month-to-month,Fiber optic,Electronic check,0,No,No,Yes,No,No,Yes,No,No,Yes,Yes,No
+Female,36,95.10,3423.60,One year,Fiber optic,Bank transfer (automatic),1,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes
+Female,60,45.25,2715.00,Two year,DSL,Credit card (automatic),0,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,No
