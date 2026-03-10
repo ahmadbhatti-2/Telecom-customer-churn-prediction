@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Customer Churn Prediction
 
 End-to-end machine learning pipeline for telecom churn prediction with consistent training and inference feature contracts.
@@ -241,3 +242,7 @@ Artifacts saved in `artifacts/`:
   - `pip install -r requirements.txt`
 
 ---
+=======
+# Telecom-customer-churn-prediction
+Machine Learning project to predict customer churn using Python.
+>>>>>>> 74b79570e8573b65f244d5a835c1648dde2e2c33
